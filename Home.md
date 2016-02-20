@@ -1,7 +1,7 @@
 Welcome to the Software-Engineering-Game-Application wiki!
 
 ## How to Run the Game
-* In the code file viewer, select either the **master** or **develop** branch. 
+* In the code file viewer, select either the **master** or **develop** branch. (master contains the latest stable release, develop is possibly unstable but more up-to-date)
 * Locate the executable file and click it ('game_v#_#.exe')
 * Download the file by clicking 'View Raw' and run the program from your browser's download tray.
 
