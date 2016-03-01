@@ -12,3 +12,11 @@ Welcome to the Software-Engineering-Game-Application wiki!
 * US3: "I want there to be an accessible mute/unmute option in the options screen." Assigned to **Tyler Thompson**
 * US6: "I want to be able to choose my character from a preset list of characters, at least one of which must be female." Assigned to **Chris Foss and Andrew Schutz**
 * US7: "I want to be able to control my character and walk around the world using the WASD keys by default." Assigned to **Tyler Thompson**
+
+## Second 2-week cycle:
+**User Stories Selected:**
+* US5. "I want to be able to pause the game and access a menu where I can resume, exit, save progress, or go to options at any time by pressing a key. (ESC by default)" Assigned to **Andrew Schutz**
+* US8. "I want my character to have a health bar and a power bar which are displayed in a GUI to the user while in-game." Assigned to **Tyler Thompson**
+* US9. "I want enemies to wander when they are a significant distance from the player, and move toward the player if they come within a given radius of aggression." Assigned to **Tyler Thompson**
+* US19. "I want the player to be forced into a battle if they are approached by an enemy." Assigned to **Chris Foss**
+* US10. "I want a turn-based battle system where the player is given a choice of action and an unlimited amount of time to make their choice, then the enemy is given a choice of action, and the process repeats until one side is victorious." Assigned to **Chris Foss and Andrew Schutz**
