@@ -24,3 +24,4 @@ Welcome to the Software-Engineering-Game-Application wiki!
 ## Third 2-week cycle:
 **User Stories Selected:**
 * US4. "I want to be able to customize my control scheme from the options screen. (re-bind the keys)" Assigned to **Tyler Thompson**
+* US12. "I want time in-game to be integrated with real-life time (based on laptop/cell phone clock) that will change what the game looks like when it is night vs when it is day." Assigned to **Andrew Schutz**
