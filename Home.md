@@ -25,4 +25,5 @@ Welcome to the Software-Engineering-Game-Application wiki!
 **User Stories Selected:**
 * US4. "I want to be able to customize my control scheme from the options screen. (re-bind the keys)" Assigned to **Tyler Thompson**
 * US12. "I want time in-game to be integrated with real-life time (based on laptop/cell phone clock) that will change what the game looks like when it is night vs when it is day." Assigned to **Andrew Schutz**
-* US11. "I want to have items that are easily viewable/usable in-game."
+* US11. "I want to have items that are easily viewable/usable in-game." Assigned to **Chris Foss**
+* US13. "I want there to be an in-game shop where you can spend in-game currency." Assigned to **Tyler Thompson, Andrew Schutz, and Chris Foss** <-- needs to be broken down into smaller user stories!
