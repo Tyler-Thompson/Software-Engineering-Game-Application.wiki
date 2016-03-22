@@ -20,3 +20,7 @@ Welcome to the Software-Engineering-Game-Application wiki!
 * US9. "I want enemies to move toward the player if they come within a given radius of aggression, and wander if they are outside the radius of aggression." Assigned to **Tyler Thompson**
 * US19. "I want a turn-based battle to begin if an enemy makes contact with the player." Assigned to **Chris Foss**
 * US10. "I want a turn-based battle system where the player is given a choice of action and an unlimited amount of time to make their choice, then the enemy is given a choice of action, and the process repeats until one side is victorious." Assigned to **Chris Foss and Andrew Schutz**
+
+## Third 2-week cycle:
+**User Stories Selected:**
+* US4. "I want to be able to customize my control scheme from the options screen. (re-bind the keys)" Assigned to **Tyler Thompson**
