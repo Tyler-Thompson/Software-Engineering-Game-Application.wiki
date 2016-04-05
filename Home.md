@@ -32,4 +32,4 @@ Welcome to the Software-Engineering-Game-Application wiki!
 **User Stories Selected:**
 * US16. "I want to unlock the ability to customize my character’s appearance (unlock outfits, cosmetic options)." Assigned to **Andrew Schutz**
 * US17. "I want a place to go to play mini-games when I get bored in the game world." Assigned to **Tyler Thompson**
-* US14. "I want there to be unique boss fights such that no boss fight is the same as the previous boss fight or any other boss fight." Assigned to **Chris Foss**
+* US14. "I want to be able to fight unique bosses such that no boss is the same as any other boss in this application." Assigned to **Chris Foss**
