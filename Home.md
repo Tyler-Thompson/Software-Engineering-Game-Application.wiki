@@ -27,3 +27,9 @@ Welcome to the Software-Engineering-Game-Application wiki!
 * US12. "I want time in-game to be integrated with real-life time (based on device clock) that will change what the game looks like when it is night vs when it is day." Assigned to **Andrew Schutz**
 * US11. "I want to receive armor, weapons, potions from the shop, and currency from defeated enemies and be able to use them in-game. I want the items in the inventory to be viewed via the i button by default, and be togglable." Assigned to **Chris Foss**
 * US13. "I want there to be an in-game shop where you can spend in-game currency." Assigned to **Tyler Thompson, Andrew Schutz, and Chris Foss** <-- needs to be broken down into smaller user stories!
+
+## Fourth 2-week cycle:
+**User Stories Selected:**
+* US16. "I want to unlock the ability to customize my character’s appearance (unlock outfits, cosmetic options)." Assigned to **Andrew Schutz**
+* US17. "I want a place to go to play mini-games when I get bored in the game world." Assigned to **Tyler Thompson**
+* US14. "I want there to be unique boss fights such that no boss fight is the same as the previous boss fight or any other boss fight." Assigned to **Chris Foss**
