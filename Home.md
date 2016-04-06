@@ -31,5 +31,7 @@ Welcome to the Software-Engineering-Game-Application wiki!
 ## Fourth 2-week cycle:
 **User Stories Selected:**
 * US16. "I want to unlock the ability to customize my character’s appearance (unlock outfits, cosmetic options)." Assigned to **Andrew Schutz**
-* US17. "I want a place to go to play mini-games when I get bored in the game world." Assigned to **Tyler Thompson**
+* US17-1. "I want there to be a character in the game who tells the player about mini-games." Assigned to **Tyler Thompson**
+* US17-2. "I want the player to enter a minigame if they run into a minigame icon that will be placed next to the character who tells the player about mini-games." Assigned to **Tyler Thompson**
+* US17-3. "I want the player to win coins for successfully completing a minigame." Assigned to **Tyler Thompson**
 * US14. "I want to be able to fight unique bosses such that no boss is the same as any other boss in this application." Assigned to **Chris Foss**
