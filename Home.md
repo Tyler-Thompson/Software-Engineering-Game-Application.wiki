@@ -37,4 +37,4 @@ Welcome to the Software-Engineering-Game-Application wiki!
 * US20. "I want to be able to play through a complete level of the game that ends with a boss fight." Assigned to **Tyler Thompson, Chris Foss, and Andrew Schutz**
 
 ## For Future Development-- End of Class:
-** PowerPoint of ideas for expansion on project: ** https://docs.google.com/presentation/d/1hwZEzmEeR-9fEgrotP0G6Q0K07DOilvB23Xx_VCBS2E/edit?usp=sharing
+**PowerPoint of ideas for expansion on project:** https://docs.google.com/presentation/d/1hwZEzmEeR-9fEgrotP0G6Q0K07DOilvB23Xx_VCBS2E/edit?usp=sharing
