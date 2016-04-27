@@ -35,3 +35,6 @@ Welcome to the Software-Engineering-Game-Application wiki!
 * US17-2. "I want the player to enter a minigame where they can win coins if they run into a minigame icon that will be placed next to the character who tells the player about mini-games." Assigned to **Tyler Thompson**
 * US14. "I want to be able to fight unique bosses such that no boss is the same as any other boss in this application." Assigned to **Chris Foss**
 * US20. "I want to be able to play through a complete level of the game that ends with a boss fight." Assigned to **Tyler Thompson, Chris Foss, and Andrew Schutz**
+
+## For Future Development-- End of Class:
+** PowerPoint of ideas for expansion on project: ** https://docs.google.com/presentation/d/1hwZEzmEeR-9fEgrotP0G6Q0K07DOilvB23Xx_VCBS2E/edit?usp=sharing
